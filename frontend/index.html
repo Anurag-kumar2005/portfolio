@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="description" content="Anurag Kumar – BCA Student & Aspiring Software Developer skilled in HTML, CSS, JavaScript, Python, Node.js and MongoDB.">
+<meta name="keywords" content="Anurag Kumar, Portfolio, Web Developer, BCA Student, HTML, CSS, JavaScript, Python">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+  <nav>
+  <h2 class="logo">AK</h2>
+
+  <ul id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certifications</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- Social Icons -->
+  <div class="nav-socials">
+    <a href="https://linkedin.com/in/anurag-kumar11122005" target="_blank" class="social-icon">
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://github.com/Anurag-kumar2005" target="_blank" class="social-icon">
+      <i class="fa-brands fa-github"></i>
+    </a>
+  </div>
+ 
+
+
+</div>
+</nav>
+
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="pic">
+            <img src="/frontend/profile.jpeg" class=" profile-picture" alt="profile" >
+        </div>
+        
+        <h1>Hello, I'm <span>Anurag Kumar</span></h1>
+      <p>BCA Student | Aspiring Software Developer</p><br>
+
+
+   
+        <button onclick="document.getElementById('contactForm').scrollIntoView({behavior:'smooth'})">
+  Contact Me
+</button>
+ 
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2><br><br>
+        <p> 
+           • Currently pursuing Bachelor of Computer Applications 
+                 at Kristu jayanti (Deemed to be) University, Bengaluru.<br>
+           • I am passionate in web development with a strong interest
+                in coding and object-oriented programming. <br>
+           • I'm constantly learning and exploring new technologies,
+                with a particular interest in web development and
+                creating user-friendly applications.<br>
+           • My goal is to become a skilled software developer who can
+                contribute to innovative projects and make a positive
+                 impact through technology.<br>
+           
+        </p>
+    </section>
+
+    <!-- Skills Section --> 
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <button>JavaScript</button>
+            <button>Python</button>
+            <button>HTML</button>
+            <button>CSS</button>
+            <button>C</button>
+            <button>MySQL</button>
+            <button>MongoDB</button>
+            <button>Git & GitHub</button>
+        </div>
+       
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Single-page responsive portfolio using HTML, CSS, and JS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Youtube and twitter clone</h3>
+            <p>Clone of youtube and twitter layout using HTML and CSS.</p>
+        </div>
+       
+    </section>
+     
+   <!-- Certificates Section -->
+<section id="certificates">
+    <h2>Certificates</h2>
+
+    <div class="certificates-container">
+
+        <div class="certificate-card">
+            <iframe src="certificates/nasscom.pdf"></iframe>
+            <h3>NASSCOM Certificate</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/frontend.pdf"></iframe>
+            <h3>Front End Web Developer Certificate</h3>
+        </div>
+
+
+        <div class="certificate-card">
+            <iframe src="certificates/html.pdf"></iframe>
+            <h3>HTML5 Certificate</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/css3.pdf"></iframe>
+            <h3>CSS3 Certificate</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/javascript.pdf"></iframe>
+            <h3>JavaScript Certificate</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/nodejs.pdf"></iframe>
+            <h3>Node JS Certificate</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/gitgithub.pdf"></iframe>
+            <h3>Git & GitHub</h3>
+        </div>
+
+        <div class="certificate-card">
+            <iframe src="certificates/mongodb.pdf"></iframe>
+            <h3>MongoDB Certificate</h3>
+        </div>
+
+        
+    </div>
+</section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+    <h2>My Resume</h2>
+
+    <div class="resume-container">
+
+        <!-- Left Side Content -->
+        <div class="resume-info">
+            <h3>Anurag Kumar</h3>
+            <p>Passionate Web Developer & BCA Student with strong interest in building responsive and user-friendly applications.</p>
+
+            <ul class="resume-highlights">
+                <li>✔ Strong foundation in HTML, CSS, JavaScript</li>
+                <li>✔ Backend with Node.js & MongoDB</li>
+                <li>✔ Problem Solving & OOP in Python</li>
+                <li>✔ Git & GitHub Version Control</li>
+            </ul>
+
+            <div class="resume-buttons">
+                <a href="resume/resume.pdf" target="_blank" class="resume-btn view">
+                    View Resume 
+                </a>
+
+                <a href="resume/resume.pdf" download class="resume-btn download">
+                    Download Resume
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Side Preview -->
+         <div class="resume-preview">
+            <iframe src="resume/resume.pdf#toolbar=0"></iframe>
+        </div>
+
+    </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+       <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="formMsg"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Anuragkumar | All Rights Reserved</p>
+    </footer>
+
+   <!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("5R8YwYkRw-ADsgabl");
+})();
+</script>
+
+<!-- Your JS -->
+
+
+
+<script src="/frontend/script.js"></script>
+</body>
+</html>
